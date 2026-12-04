@@ -1,4 +1,4 @@
-![Illustrative studio portrait beside a translucent reference photo of the same fictional person](./truesight-verification-cover.jpg)
+![Concept illustration of copper light passing through three panes of navy optical glass](./truesight-optical-cover.jpg)
 
 # TrueSight Tech LLC
 
