@@ -1,4 +1,4 @@
-![TrueSight logo and biometrics and computer vision tagline beside an illustration of copper light crossing navy glass](./truesight-brand-optical-cover.jpg)
+![TrueSight wordmark beside an illustration of copper light crossing navy glass](./truesight-wordmark-optical-cover.jpg)
 
 # TrueSight Tech LLC
 
