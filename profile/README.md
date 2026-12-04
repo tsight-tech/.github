@@ -30,10 +30,6 @@ These results come from NIST’s By Developer view dated November 6, 2026. Each 
 
 [TrueSight benchmark summary](https://tsight.tech/#benchmarks) · [NIST report card](https://face.nist.gov/frte/reportcards/11/tsight_000.html) · [NIST FRTE results](https://pages.nist.gov/frvt/html/frvt11.html#accuracy-by-developer)
 
-[![NIST chart of false match and false non-match rates for tsight_000 across four datasets](./nist-verification-tradeoffs.jpg)](https://face.nist.gov/frte/reportcards/11/tsight_000.html)
-
-*NIST’s `tsight_000` report card plots false non-match rates against false match rates across four test datasets.*
-
 ## Face technology SDKs
 
 ### Face Recognition
