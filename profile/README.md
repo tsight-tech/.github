@@ -1,4 +1,4 @@
-![TrueSight wordmark beside an illustration of copper light crossing navy glass](./truesight-wordmark-optical-cover.jpg)
+![TrueSight wordmark beside an illustration of copper light crossing navy glass](./truesight-centered-optical-cover.jpg)
 
 # TrueSight Tech LLC
 
