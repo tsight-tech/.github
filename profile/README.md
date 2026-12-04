@@ -1,4 +1,4 @@
-![Concept illustration of copper light passing through three panes of navy optical glass](./truesight-optical-cover.jpg)
+![TrueSight logo and biometrics and computer vision tagline beside an illustration of copper light crossing navy glass](./truesight-brand-optical-cover.jpg)
 
 # TrueSight Tech LLC
 
